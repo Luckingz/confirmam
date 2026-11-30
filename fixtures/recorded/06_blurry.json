@@ -1,0 +1,26 @@
+{
+  "extraction": {
+    "amount_kobo": 2500000,
+    "currency": "NGN",
+    "recipient_name": null,
+    "recipient_account_last4": null,
+    "sender_name": null,
+    "sender_bank": null,
+    "recipient_bank": null,
+    "transaction_time": null,
+    "session_id": null,
+    "reference": null,
+    "status_text": "Successful",
+    "amount_in_words": null,
+    "image_kind": "other",
+    "field_confidence": {
+      "amount_kobo": 0.52
+    },
+    "field_boxes": {}
+  },
+  "inspection": {
+    "tamper_suspected": false,
+    "rationale": "Image heavily cropped and blurred.",
+    "boxes": []
+  }
+}

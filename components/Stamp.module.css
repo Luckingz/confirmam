@@ -1,0 +1,38 @@
+.stampWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 12px 0 6px;
+}
+
+.stampSvg {
+  width: 210px;
+  height: 92px;
+  overflow: visible;
+  animation: stampLand 160ms cubic-bezier(0.18, 0.89, 0.32, 1.28) forwards;
+}
+
+@keyframes stampLand {
+  0% {
+    opacity: 0.2;
+    transform: scale(1.35) translateY(-4px);
+  }
+  75% {
+    opacity: 1;
+    transform: scale(0.98) translateY(2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stampSvg {
+    animation: stampFade 180ms ease-out forwards;
+  }
+  @keyframes stampFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}

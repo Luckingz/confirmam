@@ -1,0 +1,9 @@
+node_modules
+.next
+.env
+.env.local
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/db.json
+playwright-report
+test-results

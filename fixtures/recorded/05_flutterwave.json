@@ -1,0 +1,34 @@
+{
+  "extraction": {
+    "amount_kobo": 2500000,
+    "currency": "NGN",
+    "recipient_name": "ADA OKAFOR",
+    "recipient_account_last4": "4821",
+    "sender_name": "CHUKA ENO",
+    "sender_bank": "Harbour Bank",
+    "recipient_bank": "Iroko MFB",
+    "transaction_time": "2026-11-30T11:15:00+01:00",
+    "session_id": null,
+    "reference": "FLW-MOCK-20261130-88421",
+    "status_text": "Successful",
+    "amount_in_words": null,
+    "image_kind": "transfer_receipt",
+    "field_confidence": {
+      "amount_kobo": 0.99,
+      "reference": 0.99
+    },
+    "field_boxes": {
+      "reference": [
+        0.09,
+        0.72,
+        0.75,
+        0.76
+      ]
+    }
+  },
+  "inspection": {
+    "tamper_suspected": false,
+    "rationale": "Clean checkout receipt.",
+    "boxes": []
+  }
+}

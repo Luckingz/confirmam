@@ -1,0 +1,63 @@
+:root {
+  --paper: #EEE8DA;
+  --desk: #D9D1BE;
+  --ink: #15120E;
+  --soft-ink: #5B5548;
+  --rule: rgba(21, 18, 14, 0.2);
+  --rule-strong: rgba(21, 18, 14, 0.45);
+
+  --green: #1F5A3D;
+  --red: #B2301A;
+  --ochre: #9A6A0B;
+
+  --font-sans: var(--font-familjen), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-plex-mono), monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background-color: var(--desk);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+  border-radius: 0;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 2px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
