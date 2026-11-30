@@ -25,8 +25,8 @@ export const ExtractedFieldsSchema = z.object({
   status_text: z.string().nullable(),
   amount_in_words: z.string().nullable(),
   image_kind: z.enum(['transfer_receipt', 'sms_alert', 'other']),
-  field_confidence: z.record(z.number()),
-  field_boxes: z.record(BoxSchema),
+  field_confidence: z.record(z.string(), z.number()),
+  field_boxes: z.record(z.string(), BoxSchema),
 });
 
 export interface VisualInspectionResult {
